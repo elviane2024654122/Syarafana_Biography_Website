@@ -1,0 +1,108 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8ed;
+    color: #344b3b;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    background-color: #dce9c9;
+    padding: 40px 20px;
+}
+
+header h1 {
+    color: #315c40;
+    font-size: 35px;
+}
+
+header p {
+    color: #657c55;
+    margin-top: 8px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #e9efcf;
+    padding: 12px;
+}
+
+nav table {
+    margin: auto;
+}
+
+nav a {
+    text-decoration: none;
+    color: #315c40;
+    font-weight: bold;
+    padding: 10px;
+}
+
+nav a:hover {
+    color: #b18b32;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px 20px;
+}
+
+section h2 {
+    color: #315c40;
+    margin-bottom: 15px;
+}
+
+/* PROFILE CARD */
+.profile {
+    background-color: #ffffff;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.profile img {
+    display: block;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.profile h3 {
+    color: #47734f;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+.button {
+    display: inline-block;
+    background-color: #668b62;
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    margin-top: 20px;
+}
+
+.button:hover {
+    background-color: #315c40;
+}
+
+/* FOOTER */
+footer {
+    background-color: #dce9c9;
+    padding: 20px;
+    margin-top: 30px;
+    color: #526b4e;
+}

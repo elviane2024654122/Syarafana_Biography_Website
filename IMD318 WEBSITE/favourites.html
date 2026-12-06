@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Syarafana Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<header>
+
+    <div class="logo">SYARAFANA.</div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT ME</a>
+        <a href="hobby.html">HOBBY</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="education.html">EDUCATION</a>
+        <a href="achievement.html">ACHIEVEMENT</a>
+        <a href="favourites.html">FAVOURITES</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <!-- DATE AND TIME -->
+
+    <div class="date-time-widget">
+        <span id="current-date">Loading...</span>
+        <span id="current-time">Loading...</span>
+    </div>
+
+</header>
+
+<section class="favourites-page">
+  <div class="fav-page-header">
+    <span class="fav-eyebrow">Soundtrack, Stories & Soul</span>
+    <h2>My Favourites</h2>
+    <p>A little corner dedicated to the song on repeat, stories she loves, and someone special.</p>
+  </div>
+
+  <!-- 1. FAVOURITE SONG (Local Video with Sound) -->
+  <div class="fav-block">
+    <div class="block-label">
+      <span class="step-num">01</span>
+      <h3>Favourite Song</h3>
+    </div>
+
+    <div class="song-stage">
+      <div class="video-wrapper">
+        <!-- 'controls' lets visitors play/pause and control volume -->
+        <video controls preload="metadata" poster="song-cover.jpg">
+          <source src="favsong.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="song-details">
+        <span class="now-playing-badge">&#9835; On Repeat</span>
+        <h4>Keep Me — Novo Amor</h4>
+        <p>
+          Turn the sound up! 
+The song "Keep Me" by Novo Amor explores themes of inner conflict, emotional struggle, and the fleeting nature of life..
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. FAVOURITE SONG (Local Sound) -->
+  <div class="fav-block">
+    <div class="block-label">
+      <h3>Another Favourite Song</h3>
+    </div>
+
+ <div class="song-stage">
+      <div class="video-wrapper">
+        <!-- 'controls' lets visitors play/pause and control volume -->
+        <video controls preload="metadata" poster="song-cover.jpg">
+          <source src="circlespm.mp3" type="audio/mp3">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="song-details">
+        <span class="now-playing-badge">&#9835; On Repeat</span>
+        <h4>Circles — Post Malone</h4>
+        <p>
+          Turn the sound up! "Circles" by Post Malone is a song that explores themes of stagnation, failed relationships, and the cycle of repeating mistakes. .
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- 2. FAVOURITE SERIES -->
+  <div class="fav-block">
+    <div class="block-label">
+      <span class="step-num">02</span>
+      <h3>Favourite Series</h3>
+    </div>
+
+    <article class="loki-card">
+      <div class="loki-poster">
+        <img src="loki.jpg" alt="Loki Series Poster">
+      </div>
+      <div class="loki-details">
+        <h3>Loki Series</h3>
+        <p>
+          Loki is an American television series created by Michael Waldron for the streaming service
+          Disney+, based on Marvel Comics featuring the character Loki. It is the third television
+          series in the Marvel Cinematic Universe...
+        </p>
+      </div>
+    </article>
+  </div>
+
+  <!-- 3. FAVOURITE PERSON (Arched Spotlight Feature) -->
+  <div class="fav-block">    <div class="block-label">
+      <span class="step-num">03</span>
+      <h3>Favourite Person</h3>
+    </div>
+
+    <div class="person-spotlight">
+      <div class="arch-photo">
+        <img src="syaramom.jpg" alt="Favourite Person">
+      </div>
+
+      <div class="person-story">
+        <span class="heart-tag">&#9829; Special Mention</span>
+        <h4>Mother</h4>
+        <p>
+          Loving a mother is one of the deepest, most universal human bonds, and it usually comes from mix of biology, early memories, and ongoing emotional support.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="copyright-footer">
+    <p>© 2026 Elviane Thomas | IMD318 - SYARAFANA PERSONAL BIOGRAPHY WEBSITE</p>
+</footer>
+
+<script>
+        function updateDateTime() {
+            const now = new Date();
+
+            document.getElementById("current-date").textContent =
+                now.toLocaleDateString("en-GB");
+
+            document.getElementById("current-time").textContent =
+                now.toLocaleTimeString("en-MY");
+        }
+
+        updateDateTime();
+        setInterval(updateDateTime, 1000);
+    </script>
+
+</body>
+</html>

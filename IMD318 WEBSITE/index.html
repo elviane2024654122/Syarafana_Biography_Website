@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Syarafana Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<header>
+
+    <div class="logo">SYARAFANA.</div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT ME</a>
+        <a href="hobby.html">HOBBY</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="education.html">EDUCATION</a>
+        <a href="achievement.html">ACHIEVEMENT</a>
+        <a href="favourites.html">FAVOURITES</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <!-- DATE AND TIME -->
+
+    <div class="date-time-widget">
+        <span id="current-date">Loading...</span>
+        <span id="current-time">Loading...</span>
+    </div>
+
+</header>
+
+
+
+<body>
+
+    <!-- KEEP ALL YOUR EXISTING WEBSITE CONTENT HERE -->
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-text">
+        <div class="eyebrow">A Little World of Mine</div>
+
+        <h1>
+            The Story of<br>
+            <span>Syarafana.</span>
+        </h1>
+
+        <p>
+            Welcome to my personal space, a little collection
+            of memories, experiences, passions and everything
+            that makes me who I am.
+        </p>
+
+        <a href="about.html" class="hero-button">
+            DISCOVER MY STORY
+        </a>
+    </div>
+
+    <div class="hero-image">
+        <img src="intro.jpg" alt="Syarafana portrait">
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION SECTION -->
+
+<section class="introduction">
+
+    <div class="intro-image">
+        <img src="abouther.jpg" alt="A portrait of Syarafana">
+    </div>
+
+    <div class="intro-text">
+
+        <div class="eyebrow">Get to Know Me</div>
+
+        <h2>Hello, I'm Syarafana.</h2>
+
+        <div class="gold-line"></div>
+
+        <p>
+Every person has a story worth telling, and mine is still unfolding. I’m someone who believes that life is made meaningful through little moments, new experiences, unexpected lessons, and the people who become part of our journey.
+        </p>
+
+        <p>
+            Currently pursuing my studies in Information Management at UiTM Sarawak, I’m passionate about learning, exploring new things, taking on challenges, and discovering what I’m capable of. Beyond academics, I enjoy being involved in activities, capturing memories through photography, exploring nature, and creating experiences that leave a lasting impression.        </p>
+
+        <p>
+I consider myself a work in progress, someone with big dreams, a curious mind, and a heart that finds meaning in the simplest things. This little space is where I share pieces of who I am, the things I love, the experiences that shape me, and the journey of becoming the person I aspire to be.
+        </p>
+
+        <a href="about.html">READ MORE ABOUT ME →</a>
+
+    </div>
+
+</section>
+
+
+<!-- PHOTO GALLERY -->
+
+<section class="gallery">
+
+    <div class="section-label">Captured Moments</div>
+
+    <h2>Fragments of My World</h2>
+
+    <p class="gallery-description">
+        Little moments, beautiful memories and unforgettable experiences.
+    </p>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-card">
+            <img src="happysyara.jpg" alt="Happy moments">
+            <h3>Little Happiness</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img src="beachsyara.jpg" alt="Beach memories">
+            <h3>By the Sea</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img src="funnysyara.jpg" alt="Fun memories">
+            <h3>My Playful Side</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img src="komando.jpg" alt="Activities and experiences">
+            <h3>Beyond Comfort</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img src="royalsyara.jpg" alt="A special portrait">
+            <h3>A Moment to Remember</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img src="abouther.jpg" alt="Personal memories">
+            <h3>Simply Me</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CLOSING SECTION -->
+
+<section class="closing">
+
+    <h2>Future Goals</h2>
+
+    <p>
+        To be a succesful daughter and have the peace she's searching for.
+        <br>
+        This is only a small glimpse of my story.
+    </p>
+
+
+</section>
+
+<footer class="copyright-footer">
+    <p>© 2026 Elviane Thomas | IMD318 - SYARAFANA PERSONAL BIOGRAPHY WEBSITE</p>
+</footer>
+
+
+    <script>
+        function updateDateTime() {
+            const now = new Date();
+
+            document.getElementById("current-date").textContent =
+                now.toLocaleDateString("en-GB");
+
+            document.getElementById("current-time").textContent =
+                now.toLocaleTimeString("en-MY");
+        }
+
+        updateDateTime();
+        setInterval(updateDateTime, 1000);
+    </script>
+
+</body>
+</html>
