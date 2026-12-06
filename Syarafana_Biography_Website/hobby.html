@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Syarafana Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<header>
+
+    <div class="logo">SYARAFANA.</div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT ME</a>
+        <a href="hobby.html">HOBBY</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="education.html">EDUCATION</a>
+        <a href="achievement.html">ACHIEVEMENT</a>
+        <a href="favourites.html">FAVOURITES</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <!-- DATE AND TIME -->
+
+    <div class="date-time-widget">
+        <span id="current-date">Loading...</span>
+        <span id="current-time">Loading...</span>
+    </div>
+
+</header>
+
+<section class="gallery">
+    <div class="section-label">Beyond the screen</div>
+    <h2>My Hobby</h2>
+    <p>The little things that bring joy to my everyday life.</p>
+  </div>
+
+  <div class="bento-grid">
+    <!-- TALL FEATURED CARD (Left) -->
+    <article class="bento-card featured-tall" style="background-image: url('hobby2.jpg');">
+      <div class="bento-overlay">
+        <span class="tag">01 / Adventure</span>
+        <div class="bento-bottom">
+          <h3>Riding Motorcycle</h3>
+          <p>
+            By doing this, it turns everyday travel into an exhilarating, full-body experience 
+            of freedom and presence.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- RIGHT COLUMN STACK -->
+    <div class="bento-right-stack">
+      <!-- WIDE CARD TOP -->
+      <article class="bento-card wide-card" style="background-image: url('hobby1.jpg');">
+        <div class="bento-overlay">
+          <span class="tag">02 / Wellness</span>
+          <div class="bento-bottom">
+            <h3>Jogging</h3>
+            <p>Simply just a way to clear the mind and energize the body.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- WIDE CARD BOTTOM (Dark Running Tracker Theme) -->
+      <article class="bento-card wide-card dark-tracker">
+        <div class="tracker-content">
+          <div class="tracker-text">
+            <span class="tag accent-tag">03 / Personal Best</span>
+            <h3>Syara's Pace</h3>
+            <p>
+              Once you truly start enjoying jogging, the miles effortlessly fade away, especially 
+              when every stride falls into sync with the rhythm of your favorite music.
+            </p>
+          </div>
+          
+          <!-- Highlights your 5:58/km & 23m 50s stats cleanly -->
+          <div class="tracker-visual">
+            <img src="pace.jpg" alt="Syara's Pace Route">
+            <div class="stat-pill">
+              <div>
+                <small>PACE</small>
+                <strong>5:58 /km</strong>
+              </div>
+              <div class="divider"></div>
+              <div>
+                <small>TIME</small>
+                <strong>23m 50s</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="copyright-footer">
+    <p>© 2026 Elviane Thomas | IMD318 - SYARAFANA PERSONAL BIOGRAPHY WEBSITE</p>
+</footer>
+
+<script>
+        function updateDateTime() {
+            const now = new Date();
+
+            document.getElementById("current-date").textContent =
+                now.toLocaleDateString("en-GB");
+
+            document.getElementById("current-time").textContent =
+                now.toLocaleTimeString("en-MY");
+        }
+
+        updateDateTime();
+        setInterval(updateDateTime, 1000);
+    </script>
+
+</body>
+</html>
